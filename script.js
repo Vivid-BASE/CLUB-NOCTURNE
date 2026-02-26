@@ -40,8 +40,10 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     });
 
-    // Header scroll transparency effect
+    // Header scroll transparent effect and Back to Top button visibility
     const header = document.querySelector('.header');
+    const backToTop = document.getElementById('back-to-top');
+
     window.addEventListener('scroll', () => {
         if (window.scrollY > 50) {
             header.style.background = 'rgba(15, 15, 15, 0.95)';
@@ -50,5 +52,20 @@ document.addEventListener('DOMContentLoaded', () => {
             header.style.background = 'rgba(15, 15, 15, 0.8)';
             header.style.padding = '20px 0';
         }
+
+        // Back to top visibility
+        if (window.scrollY > 300) {
+            backToTop.classList.add('show');
+        } else {
+            backToTop.classList.remove('show');
+        }
+    });
+
+    // Back to top click event
+    backToTop.addEventListener('click', () => {
+        window.scrollTo({
+            top: 0,
+            behavior: 'smooth'
+        });
     });
 });
