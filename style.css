@@ -725,6 +725,16 @@ h3 {
         order: 2;
     }
 
+    .hero-subtitle {
+        font-size: 0.9rem;
+        letter-spacing: 0.1em;
+    }
+
+    .about-text p {
+        text-align: left;
+        letter-spacing: normal;
+    }
+
     .sp-only {
         display: block;
     }
